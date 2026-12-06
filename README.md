@@ -61,7 +61,7 @@ The fan and steady-state temperature data also made a hardware problem obvious: 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/SerpentXSF/Bitaxe-Hashrate-Benchmark.git
+git clone https://gitlab.com/decentralized-mining/Bitaxe-Hashrate-Benchmark.git
 cd Bitaxe-Hashrate-Benchmark
 ```
 
